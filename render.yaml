@@ -1,0 +1,60 @@
+# Render Blueprint: one-click deploy of Ballose (API + web + PostgreSQL).
+# Deploy: https://render.com/deploy?repo=https://github.com/dawit-bob/BALLOSE
+# Free-tier notes: services sleep after ~15 min idle (first request wakes them, ~1 min);
+# the free database expires after 30 days; uploaded developer builds are lost on redeploy (no disk on free).
+databases:
+  - name: ballose-db
+    plan: free
+    databaseName: ballose
+    user: ballose
+
+services:
+  - type: web
+    name: ballose-api
+    runtime: docker
+    plan: free
+    dockerfilePath: ./apps/api/Dockerfile
+    dockerContext: .
+    healthCheckPath: /health
+    envVars:
+      - key: DATABASE_URL
+        fromDatabase: { name: ballose-db, property: connectionString }
+      - key: NODE_ENV
+        value: production
+      - key: JWT_SECRET
+        generateValue: true
+      - key: SESSION_SIGNING_SECRET
+        generateValue: true
+      - key: ADMIN_EMAIL
+        value: admin@ballose.local
+      - key: ADMIN_PASSWORD
+        generateValue: true
+      - key: SEED_ON_START
+        value: "true"
+      - key: SEED_DEMO
+        value: "true"
+      # Demo deployment: test-mode payments only. Replace with stripe/chapa keys for real money.
+      - key: PAYMENT_PROVIDERS
+        value: sandbox
+      - key: SANDBOX_WEBHOOK_SECRET
+        generateValue: true
+      - key: PUBLIC_WEB_URL
+        value: https://ballose-web.onrender.com
+      - key: PUBLIC_API_URL
+        value: https://ballose-api.onrender.com
+      - key: CORS_ORIGINS
+        value: https://ballose-web.onrender.com
+      - key: STORAGE_DIR
+        value: /tmp/ballose-storage
+
+  - type: web
+    name: ballose-web
+    runtime: docker
+    plan: free
+    dockerfilePath: ./apps/web/Dockerfile
+    dockerContext: .
+    envVars:
+      - key: API_URL
+        value: https://ballose-api.onrender.com
+      - key: NEXT_PUBLIC_API_WS_URL
+        value: wss://ballose-api.onrender.com

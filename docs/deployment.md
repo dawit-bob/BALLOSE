@@ -8,6 +8,13 @@
 - **WebSockets**: route `/v1/shows/*/ws` with sticky sessions until Redis pub/sub is added.
 - Suitable hosts: any container platform (Fly.io, Render, Railway, AWS ECS/Fargate, GCP Cloud Run with min instances ≥1 for WebSockets). For East African latency, prefer a region in or near Africa (e.g. Johannesburg, Cape Town) or Europe with an edge CDN.
 
+## One-click demo deploy (Render)
+[`render.yaml`](../render.yaml) defines the API, web app and a PostgreSQL database. Open
+`https://render.com/deploy?repo=https://github.com/dawit-bob/BALLOSE`, approve the blueprint, and wait for both services to go live.
+The API seeds the catalog and demo data on start. The superadmin is `admin@ballose.local`; its password is the generated `ADMIN_PASSWORD` value under the ballose-api service's Environment tab.
+If Render assigns different hostnames than `ballose-api.onrender.com` / `ballose-web.onrender.com`, update `API_URL`, `NEXT_PUBLIC_API_WS_URL`, `PUBLIC_WEB_URL`, `PUBLIC_API_URL` and `CORS_ORIGINS`, then redeploy.
+Free tier: services sleep when idle, the free database expires after 30 days, and payments run in sandbox (test) mode.
+
 ## Environment
 See `.env.example`. Production must set `NODE_ENV=production`, `JWT_SECRET`, `SESSION_SIGNING_SECRET`, `DATABASE_URL`, `CORS_ORIGINS`, `PUBLIC_WEB_URL`, `PUBLIC_API_URL`, and must **not** include `sandbox` in `PAYMENT_PROVIDERS`.
 

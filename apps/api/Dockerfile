@@ -21,4 +21,5 @@ COPY packages/games/catalog.json packages/games/catalog.json
 USER node
 WORKDIR /app/apps/api
 EXPOSE 4000
-CMD ["node", "dist/server.js"]
+# Seed is idempotent (catalog, badges, plans); enable with SEED_ON_START=true
+CMD ["sh", "-c", "if [ \"$SEED_ON_START\" = \"true\" ]; then node dist/db/seed.js; fi && exec node dist/server.js"]
