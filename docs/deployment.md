@@ -8,7 +8,25 @@
 - **WebSockets**: route `/v1/shows/*/ws` with sticky sessions until Redis pub/sub is added.
 - Suitable hosts: any container platform (Fly.io, Render, Railway, AWS ECS/Fargate, GCP Cloud Run with min instances ≥1 for WebSockets). For East African latency, prefer a region in or near Africa (e.g. Johannesburg, Cape Town) or Europe with an edge CDN.
 
-## One-click demo deploy (Render)
+## Production: cPanel (HahuCloud) — https://ballose.elbasgateway.com
+| Piece | Where |
+|---|---|
+| Website | Node.js app, root `~/ballose/web/apps/web`, startup `server.js`, domain `ballose.elbasgateway.com` |
+| API | Node.js app, root `~/ballose/apps/api`, startup `app.cjs`, domain `ballose-api.elbasgateway.com` |
+| Database | PostgreSQL 13 `elbasgat_ballose`, user `elbasgat_balapp` (citext not installed → fallback in migration 001) |
+| Settings & secrets | `~/ballose.env` (chmod 600) — DB URL, JWT secrets, admin password; read by `env.cjs` |
+| Code | `~/ballose` is a clone of the prebuilt `deploy` branch (built by `scripts/build-cpanel-bundle.sh`) |
+| Node | 22 (CloudLinux `cloudlinux-selector`), Passenger; WebSockets verified working |
+
+**Update to a new version**
+1. Locally: `scripts/build-cpanel-bundle.sh` (builds and pushes the `deploy` branch).
+2. cPanel Terminal: `cd ~/ballose && git pull && cd apps/api && /opt/alt/alt-nodejs22/root/usr/bin/node seed.cjs`
+3. Restart: `cloudlinux-selector restart --json --interpreter nodejs --app-root ballose/apps/api` and the same for `ballose/web/apps/web` (or the Restart buttons in *Setup Node.js App*).
+
+**Keep-alive (recommended):** Passenger stops idle apps, which pauses the in-process scheduler (tournaments, battle expiry, subscriptions). Add a cPanel cron job every 5 minutes: `curl -s -o /dev/null https://ballose-api.elbasgateway.com/health`.
+
+## Backup copy (Render)
+A second copy runs on Render at https://ballose-web.onrender.com (free tier).
 [`render.yaml`](../render.yaml) defines the API, web app and a PostgreSQL database. Open
 `https://render.com/deploy?repo=https://github.com/dawit-bob/BALLOSE`, approve the blueprint, and wait for both services to go live.
 The API seeds the catalog and demo data on start. The superadmin is `admin@ballose.local`; its password is the generated `ADMIN_PASSWORD` value under the ballose-api service's Environment tab.
