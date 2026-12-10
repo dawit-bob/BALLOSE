@@ -1,0 +1,33 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/quizzes/layout,_N_T_/quizzes/page,_N_T_/quizzes"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/quizzes/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 64,
+    "slots": {
+      "children": {
+        "hints": 96,
+        "slots": {
+          "children": {
+            "hints": 160,
+            "slots": null
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/a00eed1d231022af31692fad2174a51b276eae26d8edb6bca7a2fd682c66f187/$/quizzes",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/quizzes/page"
+    },
+    "isFallback": false
+  }
+}

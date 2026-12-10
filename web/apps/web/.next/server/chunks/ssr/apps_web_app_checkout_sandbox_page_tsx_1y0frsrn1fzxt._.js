@@ -1,0 +1,3 @@
+module.exports=[44896,a=>{"use strict";let b=(0,a.i(11857).registerClientReference)(function(){throw Error("Attempted to call the default export of [project]/apps/web/app/checkout/sandbox/page.tsx from the server, but it's on the client. It's not possible to invoke a client function from the server, it can only be rendered as a Component or passed to props of a Client Component.")},"[project]/apps/web/app/checkout/sandbox/page.tsx","default");a.s(["default",0,b])},15794,a=>{"use strict";var b=a.i(44896);a.n(b)},6381,function(a){a.n(a.i(15794))}];
+
+//# sourceMappingURL=apps_web_app_checkout_sandbox_page_tsx_1y0frsrn1fzxt._.js.map

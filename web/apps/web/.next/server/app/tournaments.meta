@@ -1,0 +1,33 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/tournaments/layout,_N_T_/tournaments/page,_N_T_/tournaments"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/tournaments/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 64,
+    "slots": {
+      "children": {
+        "hints": 96,
+        "slots": {
+          "children": {
+            "hints": 160,
+            "slots": null
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/445c44a10ff361506d371fd477f5c96b3c0255f4be71680eb1d062d142dd42cf/$/tournaments",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/tournaments/page"
+    },
+    "isFallback": false
+  }
+}

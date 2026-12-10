@@ -1,0 +1,31 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/12zzghlqdi8c5.js"
+3:"/_next/static/chunks/16yx7qo3lvea6.js"
+4:I[45744,["$2","$3"],"Providers"]
+5:I[50169,["$2","$3"],"Nav"]
+6:I[39756,["$2","$3"],"default"]
+7:I[37457,["$2","$3"],"default"]
+8:I[22016,["$2","$3"],""]
+9:I[50169,["$2","$3"],"Footer"]
+10:I[97367,["$2","$3"],"OutletBoundary"]
+11:"$Sreact.suspense"
+14:"ViewportBoundary"
+15:I[97367,["$2","$3"],"$14"]
+16:"MetadataBoundary"
+17:I[97367,["$2","$3"],"$16"]
+18:I[27201,["$2","$3"],"IconMark"]
+:HL["/_next/static/chunks/3erm75imb1zss.css","style"]
+b:X
+e:X
+e:C
+f:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","div",null,{"className":"hero","children":[["$","div",null,{"children":[["$","h1",null,{"children":"Publish your HTML5 games to Ballose"}],["$","p",null,{"children":"Reach players across Africa and the world on mobile and desktop. Upload a zip, integrate our one-file SDK, and earn a share of ad and subscription revenue."}],["$","div",null,{"className":"row","children":[["$","$L8",null,{"href":"/developer","className":"btn lg","children":"Open developer portal"}],["$","$L8",null,{"href":"/support","className":"btn lg secondary","children":"Ask a question"}]]}]]}],["$","div",null,{"className":"card","children":[["$","h3",null,{"children":"What you get"}],["$","ul",null,{"className":"muted","children":[["$","li",null,{"children":"Revenue share on ads and the Premium pool, by play time"}],["$","li",null,{"children":"Leaderboards, battles, tournaments & Daily Arena placement"}],["$","li",null,{"children":"Cloud saves, achievements and analytics"}],["$","li",null,{"children":"Transparent monthly statements"}]]}]]}]]}],["$","div",null,{"className":"grid cols-3 section","children":[["$","div","1. Create",{"className":"card","children":[["$","h3",null,{"children":"1. Create"}],["$","p",null,{"className":"muted","children":"Register your studio and add your game details and anti-cheat bounds."}]]}],["$","div","2. Integrate",{"className":"card","children":[["$","h3",null,{"children":"2. Integrate"}],["$","p",null,{"className":"muted","children":"Add the Ballose SDK: init, gameStart, gameOver(score). That’s it."}]]}],["$","div","3. Ship",{"className":"card","children":[["$","h3",null,{"children":"3. Ship"}],["$","p",null,{"className":"muted","children":"Upload a zip or HTTPS URL. Our team reviews quality, safety and rights."}]]}]]}]],null,["$","$L10",null,{"children":["$","$11",null,{"name":"Next.MetadataOutlet","children":"$@12"}]}]]}],"p":"$@13","v":null,"s":"$b"}}]]
+c:[["children",{"s":"developers","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@d","v":"$e","s":"$b"},"c":"$Qf"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3erm75imb1zss.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/12zzghlqdi8c5.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/16yx7qo3lvea6.js","async":true}]],["$","html",null,{"lang":"en","data-theme":"dark","suppressHydrationWarning":true,"children":["$","body",null,{"children":["$","$L4",null,{"children":[["$","$L5",null,{}],["$","main",null,{"className":"main","children":["$","div",null,{"className":"container","children":["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}],"notFound":[["$","div",null,{"className":"card pad-lg center","style":{"maxWidth":480,"margin":"40px auto"},"children":[["$","div",null,{"style":{"fontSize":60},"children":"🕹️"}],["$","h1",null,{"children":"Game over… for this page"}],["$","p",null,{"className":"muted","children":"We couldn’t find what you were looking for."}],["$","$L8",null,{"href":"/","className":"btn","children":"Back to Ballose"}]]}],[]]}]}]}],["$","$L9",null,{}]]}]}]}]]}],"p":"$@a","v":null,"s":"$b"},"c":"$Qc"},"h":{"r":["$","$1","h",{"children":[null,["$","$L15",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0b0918"}]]}],["$","$L17",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$11",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"For game developers · Ballose"}],["$","meta","1",{"name":"description","content":"Free instant games, Daily Arena challenges, live game shows, tournaments and battles with friends. Play on any device."}],["$","meta","2",{"name":"application-name","content":"Ballose"}],["$","link","3",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","4",{"property":"og:title","content":"Ballose"}],["$","meta","5",{"property":"og:description","content":"Play. Compete. Connect."}],["$","meta","6",{"property":"og:type","content":"website"}],["$","meta","7",{"name":"twitter:card","content":"summary"}],["$","meta","8",{"name":"twitter:title","content":"Ballose"}],["$","meta","9",{"name":"twitter:description","content":"Play. Compete. Connect."}],["$","link","10",{"rel":"icon","href":"/icon.svg"}],["$","link","11",{"rel":"apple-touch-icon","href":"/icon.svg"}],["$","$L18","12",{}]]}]}],null]}],null]}],"p":"$@19","v":null,"s":"$b"}},"u":"$@1a","b":"NQV4kd2efLHrb1ufhYQnY"}
+12:null
+b:300
+1a:true
+b:C
+d:"$undefined"
+a:"$undefined"
+19:"$undefined"
+13:"$undefined"

@@ -1,0 +1,3 @@
+module.exports=[88035,a=>{"use strict";var b=a.i(87924),c=a.i(72131),d=a.i(50944),e=a.i(94787),f=a.i(88914);function g(){let a=(0,d.useSearchParams)().get("code")??"",g=(0,d.useRouter)(),[h,i]=(0,c.useState)(null);return(0,c.useEffect)(()=>{(0,e.k)(`/tournaments/by-code/${encodeURIComponent(a)}`).then(b=>g.replace(`/tournaments/${b.id}?code=${a}`)).catch(()=>i("No open tournament matches that code."))},[a,g]),h?(0,b.jsx)(f.Z,{error:h}):(0,b.jsx)(f.x,{h:200})}a.s(["default",0,function(){return(0,b.jsx)(c.Suspense,{children:(0,b.jsx)(g,{})})}])}];
+
+//# sourceMappingURL=apps_web_app_tournaments_join_page_tsx_12j_v9aktx5v9._.js.map

@@ -1,0 +1,3 @@
+module.exports=[4569,a=>{"use strict";let b=(0,a.i(11857).registerClientReference)(function(){throw Error("Attempted to call the default export of [project]/apps/web/app/tournaments/join/page.tsx from the server, but it's on the client. It's not possible to invoke a client function from the server, it can only be rendered as a Component or passed to props of a Client Component.")},"[project]/apps/web/app/tournaments/join/page.tsx","default");a.s(["default",0,b])},67144,a=>{"use strict";var b=a.i(4569);a.n(b)},1907,function(a){a.n(a.i(67144))}];
+
+//# sourceMappingURL=apps_web_app_tournaments_join_page_tsx_1l5ofq7oxtkv_._.js.map

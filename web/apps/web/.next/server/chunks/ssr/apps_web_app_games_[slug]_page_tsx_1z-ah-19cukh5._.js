@@ -1,0 +1,3 @@
+module.exports=[46406,a=>{"use strict";let b=(0,a.i(11857).registerClientReference)(function(){throw Error("Attempted to call the default export of [project]/apps/web/app/games/[slug]/page.tsx from the server, but it's on the client. It's not possible to invoke a client function from the server, it can only be rendered as a Component or passed to props of a Client Component.")},"[project]/apps/web/app/games/[slug]/page.tsx","default");a.s(["default",0,b])},71477,a=>{"use strict";var b=a.i(46406);a.n(b)},74949,function(a){a.n(a.i(71477))}];
+
+//# sourceMappingURL=apps_web_app_games_%5Bslug%5D_page_tsx_1z-ah-19cukh5._.js.map

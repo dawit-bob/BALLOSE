@@ -1,0 +1,3 @@
+module.exports=[38600,a=>{"use strict";var b=a.i(72131),c=a.i(94787),d=a.i(52146);a.s(["B",0,function(a,e=[]){let{me:f,ready:g}=(0,d.F)(),[h,i]=(0,b.useState)(null),[j,k]=(0,b.useState)(null),[l,m]=(0,b.useState)(!0),n=(0,b.useRef)(0),o=(0,b.useCallback)(async()=>{if(!a||!g)return;let b=++n.current;m(!0);try{let d=await (0,c.k)(a);b===n.current&&(i(d),k(null))}catch(a){b===n.current&&k(a.message)}finally{b===n.current&&m(!1)}},[a,g,f?.id,...e]);return(0,b.useEffect)(()=>{o()},[o]),{data:h,error:j,loading:l||!g,reload:o,setData:i}},"y",0,function(a,c){let d=(0,b.useRef)(a);d.current=a,(0,b.useEffect)(()=>{if(null===c)return;let a=setInterval(()=>d.current(),c);return()=>clearInterval(a)},[c])}])}];
+
+//# sourceMappingURL=apps_web_lib_hooks_ts_1rx6ry9qm4irp._.js.map

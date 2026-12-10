@@ -1,0 +1,33 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/passport/layout,_N_T_/passport/page,_N_T_/passport"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/passport/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 64,
+    "slots": {
+      "children": {
+        "hints": 96,
+        "slots": {
+          "children": {
+            "hints": 160,
+            "slots": null
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/e523d3e590c9dedb35e4799e51b5ca712f0f37e6ae6088fb96406659f1bafbc6/$/passport",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/passport/page"
+    },
+    "isFallback": false
+  }
+}

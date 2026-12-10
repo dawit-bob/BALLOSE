@@ -1,0 +1,33 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/battles/layout,_N_T_/battles/page,_N_T_/battles"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/battles/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 64,
+    "slots": {
+      "children": {
+        "hints": 96,
+        "slots": {
+          "children": {
+            "hints": 160,
+            "slots": null
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/8e22a30ad5bd61344a8d285744ffcf3034c054066b5893f446b085546671880b/$/battles",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/battles/page"
+    },
+    "isFallback": false
+  }
+}

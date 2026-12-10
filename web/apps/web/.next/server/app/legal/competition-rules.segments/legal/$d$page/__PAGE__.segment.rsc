@@ -1,0 +1,33 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/12zzghlqdi8c5.js"
+3:"/_next/static/chunks/16yx7qo3lvea6.js"
+4:I[45744,["$2","$3"],"Providers"]
+5:I[50169,["$2","$3"],"Nav"]
+6:I[39756,["$2","$3"],"default"]
+7:I[37457,["$2","$3"],"default"]
+8:I[22016,["$2","$3"],""]
+9:I[50169,["$2","$3"],"Footer"]
+12:I[97367,["$2","$3"],"OutletBoundary"]
+13:"$Sreact.suspense"
+16:"ViewportBoundary"
+17:I[97367,["$2","$3"],"$16"]
+18:"MetadataBoundary"
+19:I[97367,["$2","$3"],"$18"]
+1a:I[27201,["$2","$3"],"IconMark"]
+:HL["/_next/static/chunks/3erm75imb1zss.css","style"]
+b:X
+e:X
+e:C
+11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"card pad-lg","style":{"maxWidth":820,"margin":"0 auto"},"children":[["$","h1",null,{"children":"General competition rules (draft)"}],[["$","p","0",{"className":"muted","children":"Every competition page lists its own rules, dates, eligibility and prizes. Where they differ, the competition page applies."}],["$","p","1",{"className":"muted","children":"Only scores from server-verified sessions count. Flagged sessions are reviewed by a moderator; our decision after review is final, subject to the dispute process."}],["$","p","2",{"className":"muted","children":"One account per person. Collusion, multi-accounting and automation lead to disqualification."}],["$","p","3",{"className":"muted","children":"Real-world prizes are only offered in competitions that have passed legal review, are skill-based, and publish eligibility (age, location) and how winners are verified. No purchase is necessary to enter."}],["$","p","4",{"className":"muted","children":"Disputes: raise a dispute from the competition page within 7 days of it ending."}]]]}],null,["$","$L12",null,{"children":["$","$13",null,{"name":"Next.MetadataOutlet","children":"$@14"}]}]]}],"p":"$@15","v":null,"s":"$b"}}]]
+f:[["children",{"s":{"n":"page","t":"d","k":"competition-rules","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@10","v":"$e","s":"$b"},"c":"$Q11"}]]
+c:[["children",{"s":"legal","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@d","v":"$e","s":"$b"},"c":"$Qf"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3erm75imb1zss.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/12zzghlqdi8c5.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/16yx7qo3lvea6.js","async":true}]],["$","html",null,{"lang":"en","data-theme":"dark","suppressHydrationWarning":true,"children":["$","body",null,{"children":["$","$L4",null,{"children":[["$","$L5",null,{}],["$","main",null,{"className":"main","children":["$","div",null,{"className":"container","children":["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}],"notFound":[["$","div",null,{"className":"card pad-lg center","style":{"maxWidth":480,"margin":"40px auto"},"children":[["$","div",null,{"style":{"fontSize":60},"children":"🕹️"}],["$","h1",null,{"children":"Game over… for this page"}],["$","p",null,{"className":"muted","children":"We couldn’t find what you were looking for."}],["$","$L8",null,{"href":"/","className":"btn","children":"Back to Ballose"}]]}],[]]}]}]}],["$","$L9",null,{}]]}]}]}]]}],"p":"$@a","v":null,"s":"$b"},"c":"$Qc"},"h":{"r":["$","$1","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0b0918"}]]}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$13",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Ballose — Play. Compete. Connect."}],["$","meta","1",{"name":"description","content":"Free instant games, Daily Arena challenges, live game shows, tournaments and battles with friends. Play on any device."}],["$","meta","2",{"name":"application-name","content":"Ballose"}],["$","link","3",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","4",{"property":"og:title","content":"Ballose"}],["$","meta","5",{"property":"og:description","content":"Play. Compete. Connect."}],["$","meta","6",{"property":"og:type","content":"website"}],["$","meta","7",{"name":"twitter:card","content":"summary"}],["$","meta","8",{"name":"twitter:title","content":"Ballose"}],["$","meta","9",{"name":"twitter:description","content":"Play. Compete. Connect."}],["$","link","10",{"rel":"icon","href":"/icon.svg"}],["$","link","11",{"rel":"apple-touch-icon","href":"/icon.svg"}],["$","$L1a","12",{}]]}]}],null]}],null]}],"p":"$@1b","v":null,"s":"$b"}},"u":"$@1c","b":"NQV4kd2efLHrb1ufhYQnY"}
+14:null
+b:300
+1c:true
+b:C
+10:"$undefined"
+d:"$undefined"
+a:"$undefined"
+1b:"$undefined"
+15:"$undefined"

@@ -1,0 +1,3 @@
+module.exports=[93349,a=>{"use strict";var b=a.i(7997),c=a.i(95936);a.s(["default",0,function(){return(0,b.jsxs)("div",{className:"card pad-lg center",style:{maxWidth:480,margin:"40px auto"},children:[(0,b.jsx)("div",{style:{fontSize:60},children:"🕹️"}),(0,b.jsx)("h1",{children:"Game over… for this page"}),(0,b.jsx)("p",{className:"muted",children:"We couldn’t find what you were looking for."}),(0,b.jsx)(c.default,{href:"/",className:"btn",children:"Back to Ballose"})]})}])},30414,function(a){a.n(a.i(93349))}];
+
+//# sourceMappingURL=apps_web_app_not-found_tsx_08zv29o11k2kp._.js.map
