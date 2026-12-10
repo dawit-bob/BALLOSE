@@ -1,7 +1,16 @@
 -- Ballose core schema
 -- Conventions: uuid PKs, timestamptz, money as integer minor units (cents) + ISO currency.
 
-CREATE EXTENSION IF NOT EXISTS citext;
+-- citext gives case-insensitive emails/usernames. Some shared hosts lack the extension; fall back to plain text
+-- (the API stores emails and usernames lowercase, so behaviour is the same).
+DO $$
+BEGIN
+  CREATE EXTENSION IF NOT EXISTS citext;
+EXCEPTION WHEN OTHERS THEN
+  IF NOT EXISTS (SELECT 1 FROM pg_type WHERE typname = 'citext') THEN
+    CREATE DOMAIN citext AS text;
+  END IF;
+END $$;
 
 -- array_to_string is STABLE; this wrapper is safe to mark IMMUTABLE for text[] and lets us index tags in a generated column.
 CREATE OR REPLACE FUNCTION immutable_array_to_string(text[], text) RETURNS text

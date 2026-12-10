@@ -69,7 +69,7 @@ export default async function battleRoutes(app: FastifyInstance) {
     if (!g.supports_battles) throw badRequest('This game does not support battles');
     let opponentId: string | null = null;
     if (b.opponent) {
-      const o = await one<any>(`SELECT id FROM users WHERE tenant_id=$1 AND username=$2 AND status='active'`, [req.tenantId, b.opponent]);
+      const o = await one<any>(`SELECT id FROM users WHERE tenant_id=$1 AND username=lower($2) AND status='active'`, [req.tenantId, b.opponent]);
       if (!o) throw notFound('Opponent');
       if (o.id === u.id) throw badRequest('You cannot battle yourself');
       if (await isBlockedEitherWay(u.id, o.id)) throw notFound('Opponent');
@@ -135,7 +135,7 @@ export default async function battleRoutes(app: FastifyInstance) {
 
   app.get('/battles/head-to-head/:username', async (req) => {
     const u = requireUser(req);
-    const o = await one<any>(`SELECT id FROM users WHERE tenant_id=$1 AND username=$2`, [req.tenantId, (req.params as any).username]);
+    const o = await one<any>(`SELECT id FROM users WHERE tenant_id=$1 AND username=lower($2)`, [req.tenantId, (req.params as any).username]);
     if (!o) throw notFound('Player');
     const r = await one(`SELECT
         count(*) FILTER (WHERE winner_id=$1)::int AS wins,

@@ -84,7 +84,7 @@ export default async function teamRoutes(app: FastifyInstance) {
     const { username } = parse(z.object({ username: z.string() }), req.body);
     const m = await membership(id, u.id);
     if (!m || !['captain', 'officer'].includes(m.role)) throw forbidden('Only captains and officers can invite');
-    const t = await one<any>(`SELECT id, is_minor FROM users WHERE tenant_id=$1 AND username=$2 AND status='active'`, [req.tenantId, username]);
+    const t = await one<any>(`SELECT id, is_minor FROM users WHERE tenant_id=$1 AND username=lower($2) AND status='active'`, [req.tenantId, username]);
     if (!t) throw notFound('Player');
     if (!u.isMinor && t.is_minor) throw forbidden('This player cannot be invited');
     await q(`INSERT INTO team_members (team_id, user_id, role) VALUES ($1,$2,'invited') ON CONFLICT DO NOTHING`, [id, t.id]);
@@ -114,7 +114,7 @@ export default async function teamRoutes(app: FastifyInstance) {
     const { role } = parse(z.object({ role: z.enum(['officer', 'member', 'remove']) }), req.body);
     const m = await membership(id, u.id);
     if (m?.role !== 'captain') throw forbidden('Only the captain can manage members');
-    const t = await one<any>(`SELECT id FROM users WHERE tenant_id=$1 AND username=$2`, [req.tenantId, (req.params as any).username]);
+    const t = await one<any>(`SELECT id FROM users WHERE tenant_id=$1 AND username=lower($2)`, [req.tenantId, (req.params as any).username]);
     if (!t || t.id === u.id) throw badRequest('Invalid member');
     if (role === 'remove') await q('DELETE FROM team_members WHERE team_id=$1 AND user_id=$2', [id, t.id]);
     else await q(`UPDATE team_members SET role=$3 WHERE team_id=$1 AND user_id=$2 AND role <> 'invited'`, [id, t.id, role]);

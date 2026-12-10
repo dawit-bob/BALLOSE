@@ -8,7 +8,7 @@ import { areFriends, friendIds, isBlockedEitherWay, screenText } from '../lib/so
 import { bumpMissions, checkBadges } from '../lib/progression.js';
 
 async function userByName(tenantId: string, username: string) {
-  const u = await one<any>(`SELECT id, username, is_minor, privacy FROM users WHERE tenant_id=$1 AND username=$2 AND status='active'`, [tenantId, username]);
+  const u = await one<any>(`SELECT id, username, is_minor, privacy FROM users WHERE tenant_id=$1 AND username=lower($2) AND status='active'`, [tenantId, username]);
   if (!u) throw notFound('Player');
   return u;
 }

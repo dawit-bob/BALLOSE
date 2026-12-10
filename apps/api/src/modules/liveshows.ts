@@ -79,7 +79,7 @@ export async function control(showId: string, actor: AuthUser, action: 'start' |
     const lb = await showLeaderboard(showId, 50) as any[];
     const top = [150, 100, 75, 50, 50, 30, 30, 30, 30, 30];
     for (const [i, row] of lb.entries()) {
-      const u = await one<any>('SELECT id FROM users WHERE username=$1 AND tenant_id=$2', [row.username, s.tenant_id]);
+      const u = await one<any>('SELECT id FROM users WHERE username=lower($1) AND tenant_id=$2', [row.username, s.tenant_id]);
       if (u) await awardXp(u.id, (top[i] ?? 10), 'live_show', showId);
     }
     broadcast(showId, { type: 'ended', leaderboard: lb.slice(0, 20) });
