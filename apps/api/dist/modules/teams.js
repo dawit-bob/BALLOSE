@@ -83,7 +83,7 @@ export default async function teamRoutes(app) {
         const m = await membership(id, u.id);
         if (!m || !['captain', 'officer'].includes(m.role))
             throw forbidden('Only captains and officers can invite');
-        const t = await one(`SELECT id, is_minor FROM users WHERE tenant_id=$1 AND username=$2 AND status='active'`, [req.tenantId, username]);
+        const t = await one(`SELECT id, is_minor FROM users WHERE tenant_id=$1 AND username=lower($2) AND status='active'`, [req.tenantId, username]);
         if (!t)
             throw notFound('Player');
         if (!u.isMinor && t.is_minor)
@@ -118,7 +118,7 @@ export default async function teamRoutes(app) {
         const m = await membership(id, u.id);
         if (m?.role !== 'captain')
             throw forbidden('Only the captain can manage members');
-        const t = await one(`SELECT id FROM users WHERE tenant_id=$1 AND username=$2`, [req.tenantId, req.params.username]);
+        const t = await one(`SELECT id FROM users WHERE tenant_id=$1 AND username=lower($2)`, [req.tenantId, req.params.username]);
         if (!t || t.id === u.id)
             throw badRequest('Invalid member');
         if (role === 'remove')

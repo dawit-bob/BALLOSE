@@ -9,7 +9,7 @@ export default async function userRoutes(app) {
     app.get('/users/:username', async (req) => {
         const { username } = req.params;
         const u = await one(`SELECT id, username, display_name, bio, avatar, xp, level, country, is_premium, is_minor, privacy, created_at
-       FROM users WHERE tenant_id=$1 AND username=$2 AND status='active'`, [req.tenantId, username]);
+       FROM users WHERE tenant_id=$1 AND username=lower($2) AND status='active'`, [req.tenantId, username]);
         if (!u)
             throw notFound('Player');
         const viewer = req.user?.id;

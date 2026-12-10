@@ -73,7 +73,7 @@ export default async function battleRoutes(app) {
             throw badRequest('This game does not support battles');
         let opponentId = null;
         if (b.opponent) {
-            const o = await one(`SELECT id FROM users WHERE tenant_id=$1 AND username=$2 AND status='active'`, [req.tenantId, b.opponent]);
+            const o = await one(`SELECT id FROM users WHERE tenant_id=$1 AND username=lower($2) AND status='active'`, [req.tenantId, b.opponent]);
             if (!o)
                 throw notFound('Opponent');
             if (o.id === u.id)
@@ -147,7 +147,7 @@ export default async function battleRoutes(app) {
     });
     app.get('/battles/head-to-head/:username', async (req) => {
         const u = requireUser(req);
-        const o = await one(`SELECT id FROM users WHERE tenant_id=$1 AND username=$2`, [req.tenantId, req.params.username]);
+        const o = await one(`SELECT id FROM users WHERE tenant_id=$1 AND username=lower($2)`, [req.tenantId, req.params.username]);
         if (!o)
             throw notFound('Player');
         const r = await one(`SELECT

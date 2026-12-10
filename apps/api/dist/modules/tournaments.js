@@ -138,7 +138,7 @@ export async function finishTournament(tournamentId) {
     const prizes = [300, 200, 150, 100, 80, 60, 50, 40, 30, 20];
     if (!t.team_based) {
         for (const [i, s] of standings.entries()) {
-            const u = await one('SELECT id FROM users WHERE username=$1 AND tenant_id=$2', [s.username, t.tenant_id]);
+            const u = await one('SELECT id FROM users WHERE username=lower($1) AND tenant_id=$2', [s.username, t.tenant_id]);
             if (!u)
                 continue;
             if (t.prize_type !== 'none')
@@ -309,7 +309,7 @@ export default async function tournamentRoutes(app) {
         requireRole(req, 'moderator');
         const id = parse(uuid, req.params.id);
         const b = parse(z.object({ username: z.string(), reason: z.string().min(3) }), req.body);
-        const u = await one('SELECT id FROM users WHERE username=$1 AND tenant_id=$2', [b.username, req.tenantId]);
+        const u = await one('SELECT id FROM users WHERE username=lower($1) AND tenant_id=$2', [b.username, req.tenantId]);
         if (!u)
             throw notFound('Player');
         await q('UPDATE tournament_entries SET disqualified=true WHERE tournament_id=$1 AND user_id=$2', [id, u.id]);

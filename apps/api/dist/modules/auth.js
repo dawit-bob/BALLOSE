@@ -39,12 +39,15 @@ export default async function authRoutes(app) {
     const strict = { config: { rateLimit: { max: config.isTest ? 10000 : 10, timeWindow: '1 minute' } } };
     app.post('/auth/register', strict, async (req, reply) => {
         const b = parse(registerSchema, req.body);
+        // Stored lowercase so uniqueness and lookups are case-insensitive even without the citext extension
+        b.email = b.email.toLowerCase();
+        b.username = b.username.toLowerCase();
         const age = new Date().getFullYear() - b.birthYear;
         const isMinor = age < 18;
         if (age < config.minAgeWithoutConsent && !b.parentalEmail) {
             throw badRequest(`Players under ${config.minAgeWithoutConsent} need a parent or guardian email for consent`);
         }
-        const exists = await one('SELECT 1 FROM users WHERE tenant_id=$1 AND (email=$2 OR username=$3)', [req.tenantId, b.email, b.username]);
+        const exists = await one('SELECT 1 FROM users WHERE tenant_id=$1 AND (email=lower($2) OR username=lower($3))', [req.tenantId, b.email, b.username]);
         if (exists)
             throw conflict('Email or username already in use');
         const hash = await hashPassword(b.password);
@@ -61,7 +64,7 @@ export default async function authRoutes(app) {
     });
     app.post('/auth/login', strict, async (req) => {
         const b = parse(z.object({ login: z.string().min(1), password: z.string().min(1), mfaCode: z.string().optional() }), req.body);
-        const u = await one('SELECT id, password_hash, status, role, mfa_enabled, mfa_secret FROM users WHERE tenant_id=$1 AND (email=$2 OR username=$2)', [req.tenantId, b.login]);
+        const u = await one('SELECT id, password_hash, status, role, mfa_enabled, mfa_secret FROM users WHERE tenant_id=$1 AND (email=lower($2) OR username=lower($2))', [req.tenantId, b.login]);
         // Same error whether the user exists or not
         if (!u || !(await verifyPassword(b.password, u.password_hash)))
             throw unauthorized('Incorrect login or password');
