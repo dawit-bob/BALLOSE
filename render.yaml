@@ -39,11 +39,11 @@ services:
       - key: SANDBOX_WEBHOOK_SECRET
         generateValue: true
       - key: PUBLIC_WEB_URL
-        value: https://ballose-web.onrender.com
+        value: https://ballose.elbasgateway.com
       - key: PUBLIC_API_URL
         value: https://ballose-api.onrender.com
       - key: CORS_ORIGINS
-        value: https://ballose-web.onrender.com
+        value: https://ballose.elbasgateway.com,https://ballose-web.onrender.com
       - key: STORAGE_DIR
         value: /tmp/ballose-storage
 
