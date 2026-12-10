@@ -1,0 +1,13 @@
+{
+  "name": "@ballose/mobile",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Android & iOS shells for Ballose (Capacitor). The app loads the production web app; see README.",
+  "scripts": {
+    "sync": "cap sync",
+    "android": "cap open android",
+    "ios": "cap open ios"
+  },
+  "dependencies": { "@capacitor/core": "^7.0.0", "@capacitor/android": "^7.0.0", "@capacitor/ios": "^7.0.0", "@capacitor/splash-screen": "^7.0.0", "@capacitor/push-notifications": "^7.0.0" },
+  "devDependencies": { "@capacitor/cli": "^7.0.0" }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "ballose",
+  "private": true,
+  "workspaces": ["apps/*", "packages/*"],
+  "scripts": {
+    "dev:api": "npm run dev -w @ballose/api",
+    "dev:web": "npm run dev -w @ballose/web",
+    "db:migrate": "npm run migrate -w @ballose/api",
+    "db:seed": "npm run seed -w @ballose/api",
+    "test": "npm test -w @ballose/api",
+    "build": "npm run build -w @ballose/api && npm run build -w @ballose/web",
+    "typecheck": "npm run typecheck -w @ballose/api"
+  },
+  "engines": { "node": ">=20" }
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Ballose — Play. Compete. Connect.",
+  "short_name": "Ballose",
+  "description": "Instant games, daily challenges, live game shows and battles with friends.",
+  "start_url": "/?source=pwa",
+  "display": "standalone",
+  "background_color": "#0b0918",
+  "theme_color": "#0b0918",
+  "orientation": "any",
+  "categories": ["games", "entertainment"],
+  "icons": [
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Daily Arena", "url": "/arena" },
+    { "name": "Battles", "url": "/battles" }
+  ]
+}

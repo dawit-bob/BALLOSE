@@ -1,0 +1,9 @@
+{
+  "appId": "com.ballose.app",
+  "appName": "Ballose",
+  "webDir": "www",
+  "server": { "url": "https://play.ballose.example", "cleartext": false, "allowNavigation": ["play.ballose.example", "api.ballose.example"] },
+  "plugins": { "SplashScreen": { "launchShowDuration": 800, "backgroundColor": "#0b0918" } },
+  "android": { "allowMixedContent": false },
+  "ios": { "contentInset": "always" }
+}
